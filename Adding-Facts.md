@@ -1,4 +1,4 @@
-Got an idea for a new fact(s)? It's very easy:
+Got an idea for a new fact(s)? It's very easy to add them:
 ## Step 1: Fork the repository
 Or download as ZIP
 ## Step 2: Make the facts
